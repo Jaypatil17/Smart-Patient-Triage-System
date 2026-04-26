@@ -1,0 +1,4 @@
+SMART PATIENT TRIAGE SYSTEM REPORT
+=================================
+
+ID=1001, Name='JAY PATI', Age=21, Gender='m', Symptoms=[chest pain], Triage=URGENT, Department='General OPD', Arrival=24-04-2026 15:25:42, Notes='Priority consultation required.'
